@@ -1,0 +1,48 @@
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+API*keys*.txt
+
+# Node / Next.js / Netlify
+node_modules/
+.next/
+out/
+.netlify/
+.vercel/
+next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+
+# Python / worker
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Media and temp files
+media/
+tmp/
+temp/
+*.tmp
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.srt
+*.vtt
+*.ass
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
